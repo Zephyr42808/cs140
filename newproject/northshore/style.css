@@ -28,6 +28,15 @@ main {
     padding: 0 20px;
 }
 
+.emphasis-text {
+    color: #D97706;
+    font-weight: bold;
+}
+
+.deemphasis-text {
+    color: #64748B;
+}
+
 .attention {
     background-color: #D97706;
     border: none;
