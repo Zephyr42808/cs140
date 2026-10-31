@@ -1,0 +1,34 @@
+ul {
+  list-style-image: url(photos/Seal_of_Jefferson.png); 
+}
+body {
+  background-image: url("photos/Mt.Shasta.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+figcaption {
+  display: inline-block;
+  background-color:rgba(250, 235, 215, 0.7);
+  width: 100%;
+  box-sizing: border-box;
+}
+
+footer {
+  background-color: rgba(248, 248, 255, 0.7);
+  padding: 4px 8px;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #333;
+  color: #fff;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+

@@ -1,0 +1,17 @@
+.card{
+    background-color:blanchedalmond;
+    border: 3px solid navy;
+    box-sizing: border-box;
+    margin-bottom: 24px;
+    margin: 0 auto;
+    padding: 20px;
+    width: 400px;
+}
+.card{
+    background-color:blanchedalmond;
+    border: 3px solid navy;
+    box-sizing: border-box;
+    padding: 20px;
+    width: 400px;
+
+}
