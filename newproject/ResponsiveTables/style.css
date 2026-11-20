@@ -1,0 +1,12 @@
+.container{
+    display: flex;
+}
+
+.container main{
+    flex: 3;
+
+}
+
+.container aside{
+    flex: 1;
+}
