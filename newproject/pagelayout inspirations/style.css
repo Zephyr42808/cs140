@@ -1,3 +1,101 @@
-.ul {
-    
+body {
+  margin: 0;
+  padding: 36px 18px;
+  background: #eee9df;
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+  font-size: 16px;
+}
+
+.wrapper {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.site-header {
+  position: relative;
+  min-height: 248px;
+  padding: 52px 36px 42px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 18px 18px 0 0;
+  background-image:
+    linear-gradient(110deg, rgba(29, 40, 53, 0.92), rgba(54, 39, 44, 0.72)),
+    url("https://assets.churchofjesuschrist.org/df/42/df42b94f361ca53f44948289d4c5f52773dab1b1/general_conference_hinckley.jpeg");
+  background-size: cover;
+  background-position: center 42%;
+  background-origin: border-box;
+  background-clip: border-box;
+  color: white;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 8px 0 10px;
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.38);
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  background: #fffaf0;
+}
+
+h2 {
+  margin: 0 0 16px;
+  color: var(--wine);
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.portrait {
+  float: left;
+  width: 238px;
+  margin: 4px 25px 16px 0;
+  padding: 9px;
+  border: 1px solid #d8c9ae;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(37, 51, 66, 0.14);
+}
+
+.portrait img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  border-radius: 7px;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.reflection {
+  clear: both;
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+blockquote {
+  margin: 0 0 16px;
+  padding: 18px 22px;
+  border-left: 4px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  background: #f8f1e5;
+}
+
+blockquote p {
+  margin: 0 0 8px;
+  color: #51313a;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.5;
 }

@@ -1,24 +1,53 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sons of Kamaunu</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A short tribute to Gordon B. Hinckley and the example of steady, compassionate service he left behind.">
+  <title>Gordon B. Hinckley | A Life of Steady Faith</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <nav>
-            <ul>
-                <a href="#">Jared</a>
-                <a href="#">Nathan</a>
-                <a href="#">Gavin</a>
-            </ul>
-        </nav>
+  <div class="wrapper">
+    <header class="site-header" id="top">
+      <p class="eyebrow">A life of steady faith</p>
+      <h1>Gordon B. Hinckley</h1>
+      <p class="tagline">A prophet remembered for optimism, kindness, and a little more effort.</p>
     </header>
-    <main>
 
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#life">His life</a>
+      <a href="#teachings">His example</a>
+      <a href="#quote">Words to remember</a>
+    </nav>
+
+    <main class="content-card">
+      <section id="life" aria-labelledby="life-heading">
+        <h2 id="life-heading">A life of service</h2>
+        <figure class="portrait">
+          <img src="https://assets.ldscdn.org/db/1a/db1aadb32ea0a10ffeba950a8d103b4a87be6ca61074071/gordon_b_hinckley.jpeg?download=true" alt="Portrait of Gordon B. Hinckley">
+          <figcaption>Gordon B. Hinckley, fifteenth President of the Church.</figcaption>
+        </figure>
+        <p>Gordon B. Hinckley was born in Salt Lake City in 1910, and his life of Church service began long before he became its president. After serving a mission in Great Britain, he worked in communications and leadership roles that helped him share the Church’s message with people around the world. He became the fifteenth President of The Church of Jesus Christ of Latter-day Saints in 1995.</p>
+        <p id="teachings">I admire how President Hinckley paired a hopeful outlook with practical action. During his leadership, he encouraged members to strengthen their faith, care for their families, and treat people with greater kindness. His example reminds me that meaningful progress can come from doing ordinary good things with patience and consistency.</p>
+      </section>
+
+      <section class="reflection" id="quote" aria-labelledby="quote-heading">
+        <h2 id="quote-heading">A simple invitation</h2>
+        <blockquote>
+          <p>“May we go with determination to try a little harder to be a little better.”</p>
+          <cite>— Gordon B. Hinckley, “We Have a Work to Do,” April 1995</cite>
+        </blockquote>
+        <p class="closing-thought">That invitation feels achievable: choose one way to be more thoughtful today, then keep trying tomorrow.</p>
+      </section>
     </main>
-    
+
+    <footer class="site-footer">
+      <p>A personal tribute to a life of faith and service · 2026</p>
+    </footer>
+  </div>
 </body>
 </html>

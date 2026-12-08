@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap');
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  color: #c5b99e;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Cinzel', serif;
+  color: #d4c49b;
+  letter-spacing: 0.06em;
+}
+
+ul {
+
+}
+
+.mainp {
+  background-image: url(photos/Traveler\ above\ a\ shadowed\ archive.png);
+}
+
+.otherp {
+ background-image: url(photos/Ashen\ Archives\ Beneath\ Faint\ Stars.png);
+}
+body {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+@media (max-width: 600px) {
+  body {
+    background-position: center top;
+    background-attachment: scroll;
+  }
+}
+
