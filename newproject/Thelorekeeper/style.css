@@ -13,8 +13,26 @@ h3 {
   letter-spacing: 0.06em;
 }
 
-ul {
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background: #171611;
+}
 
+nav a {
+  display: block;
+  padding: 0.7rem 1rem;
+  color: #f1e6c8;
+  border: 1px solid #8f794c;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #8f794c;
+  color: #171611;
 }
 
 .mainp {
